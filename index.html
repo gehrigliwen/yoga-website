@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pankaj Sharma | Yoga</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="has-hero" data-page="single-page">
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="#top">Pankaj Sharma</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="header-panel" data-menu-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="header-panel" id="header-panel" data-header-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="#classes" data-nav-link data-i18n="nav.classes">Classes</a>
+          <a class="nav-link" href="#prices" data-nav-link data-i18n="nav.prices">Prices</a>
+          <a class="nav-link" href="#workshops" data-nav-link data-i18n="nav.workshops">Workshops</a>
+          <a class="nav-link" href="#retreats" data-nav-link data-i18n="nav.retreats">Retreats</a>
+          <a class="nav-link" href="#library" data-nav-link data-i18n="nav.library">Library</a>
+          <a class="nav-link" href="#about" data-nav-link data-i18n="nav.about">About</a>
+          <a class="nav-link" href="#contact" data-nav-link data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language">
+            <button type="button" class="lang-option" data-lang-option="en" aria-pressed="true">EN</button>
+            <span>/</span>
+            <button type="button" class="lang-option" data-lang-option="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="login-link" href="#contact" data-i18n="nav.login">Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero hero-landing" id="top" aria-label="Landing hero" data-section="top">
+      <img src="assets/img/hero.jpg" alt="Minimal yoga retreat landscape" loading="eager">
+    </section>
+
+    <section class="section container" id="classes" data-section="classes">
+      <p class="eyebrow">Practice</p>
+      <h1 class="page-title">Classes</h1>
+      <div class="tabs" role="tablist" aria-label="Classes options">
+        <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-i18n="calendar">Calendar</button>
+        <button class="tab-button" type="button" role="tab" aria-selected="false" data-i18n="booking">Booking</button>
+      </div>
+      <div class="placeholder-box">
+        <h2 data-i18n="calendar">Calendar</h2>
+        <p>Calendar / booking integration can be inserted here later.</p>
+        <p class="muted-text">Static placeholder layout for now.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="prices" data-section="prices">
+      <p class="eyebrow">Pricing</p>
+      <h2 class="page-title">Prices</h2>
+      <div class="simple-card-grid">
+        <article class="info-card">
+          <h3>Drop-in</h3>
+          <p class="muted-text">Placeholder pricing card.</p>
+          <p class="price-line">€ --</p>
+        </article>
+        <article class="info-card">
+          <h3>Monthly</h3>
+          <p class="muted-text">Placeholder pricing card.</p>
+          <p class="price-line">€ --</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="workshops" data-section="workshops">
+      <p class="eyebrow">Learning</p>
+      <h2 class="page-title">Workshops</h2>
+      <div class="tabs" role="tablist" aria-label="Workshops options">
+        <button class="tab-button is-active" type="button" role="tab" aria-selected="true" data-i18n="calendar">Calendar</button>
+        <button class="tab-button" type="button" role="tab" aria-selected="false" data-i18n="booking">Booking</button>
+      </div>
+      <div class="placeholder-box">
+        <h2 data-i18n="booking">Booking</h2>
+        <p>Workshop schedule and booking modules can be embedded here.</p>
+        <p class="muted-text">Current version uses a clean placeholder block.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="retreats" data-section="retreats">
+      <p class="eyebrow">Retreat</p>
+      <h2 class="page-title">Retreats</h2>
+      <div class="retreat-grid">
+        <article class="retreat-card">
+          <a class="retreat-card-media" href="#liebfrauenberg">
+            <img src="assets/img/retreat-1.jpg" alt="Retreat venue exterior placeholder">
+          </a>
+          <div class="retreat-card-body">
+            <h3><a href="#liebfrauenberg">Liebfrauenberg (DE)</a></h3>
+            <p class="retreat-date">06.11. - 08.11.26</p>
+            <a class="text-link accent-link" href="#liebfrauenberg">View retreat</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="hero hero-retreat" id="liebfrauenberg" aria-label="Retreat hero" data-section="retreats">
+      <img src="assets/img/retreat-hero.jpg" alt="Retreat landscape placeholder">
+      <div class="hero-overlay">
+        <div class="hero-overlay-inner">
+          <p class="hero-kicker">Liebfrauenberg (DE)</p>
+          <p class="hero-date">06.11. - 08.11.26</p>
+          <a href="#booking-anchor" class="btn btn-accent" data-i18n="booking">Booking</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container retreat-top" id="booking-anchor" data-section="retreats">
+      <div class="retreat-head-grid">
+        <div class="retreat-meta">
+          <p class="eyebrow">Retreat</p>
+          <h2 class="page-title">Yoga Weekend</h2>
+          <p class="subline">Seminarhaus am Liebfrauenberg near Frankfurt (Germany)</p>
+          <p class="retreat-date-large">06.11. - 08.11.2026</p>
+          <a class="booking-display-link" href="#contact" data-i18n="booking">Booking</a>
+        </div>
+
+        <div class="gallery-grid" aria-label="Retreat gallery">
+          <img src="assets/img/gallery-1.jpg" alt="Retreat gallery placeholder 1">
+          <img src="assets/img/gallery-2.jpg" alt="Retreat gallery placeholder 2">
+          <img src="assets/img/gallery-3.jpg" alt="Retreat gallery placeholder 3">
+          <img src="assets/img/gallery-4.jpg" alt="Retreat gallery placeholder 4">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" data-section="retreats">
+      <div class="accordion-list" data-accordion-root>
+        <div class="accordion-item is-open">
+          <button class="accordion-trigger" type="button" aria-expanded="true" data-accordion-trigger>
+            <span data-i18n="highlights">Highlights</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" data-accordion-panel>
+            <div class="highlights-content">
+              <h2>Come home to yourself</h2>
+              <p class="line-stack">To pause</p>
+              <p class="line-stack">To breathe</p>
+              <p class="line-stack">To remember what feels true — and rest there</p>
+
+              <p>
+                For yoga teachers and practitioners.<br>
+                This weekend retreat invites you to pause, breathe, and<br>
+                return to yourself — to what feels grounded and true.<br>
+                Through asana and pranayama, we explore how alignment<br>
+                becomes a doorway to presence.<br>
+                How precision can soften into awareness.<br>
+                How practice becomes home.
+              </p>
+
+              <h3>You’ll cultivate:</h3>
+              <ul>
+                <li>Clarity in alignment and direction</li>
+                <li>Breath-led steadiness in postures and transitions</li>
+                <li>A balance of structure and ease in body and mind</li>
+                <li>Space to rest, reflect, and come home</li>
+              </ul>
+
+              <a class="btn btn-accent btn-inline" href="#contact" data-i18n="booking">Booking</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button" aria-expanded="false" data-accordion-trigger>
+            <span data-i18n="location">Location</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" data-accordion-panel hidden>
+            <p class="accordion-copy">
+              Seminarhaus am Liebfrauenberg near Frankfurt, with quiet surroundings and easy arrival access.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button" aria-expanded="false" data-accordion-trigger>
+            <span data-i18n="included">Included</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" data-accordion-panel hidden>
+            <p class="accordion-copy">
+              Placeholder for accommodation, meals, yoga sessions, and retreat materials.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button" aria-expanded="false" data-accordion-trigger>
+            <span data-i18n="schedule">Schedule</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" data-accordion-panel hidden>
+            <p class="accordion-copy">
+              Placeholder for arrival timing, daily practice blocks, meals, and departure on Sunday.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion-item">
+          <button class="accordion-trigger" type="button" aria-expanded="false" data-accordion-trigger>
+            <span data-i18n="roomsPrices">Rooms + Prices</span>
+            <span class="accordion-icon" aria-hidden="true">+</span>
+          </button>
+          <div class="accordion-panel" data-accordion-panel hidden>
+            <p class="accordion-copy">
+              Placeholder for room categories, occupancy options, and pricing details.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="footer-image-section" aria-label="Retreat closing image" data-section="retreats">
+      <img class="footer-image" src="assets/img/footer-image.jpg" alt="Retreat closing image placeholder">
+    </section>
+
+    <section class="section container" id="library" data-section="library">
+      <p class="eyebrow">Library</p>
+      <h2 class="page-title">Library</h2>
+      <div class="placeholder-box">
+        <p>Placeholder for articles, recordings, or guided practice resources.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="about" data-section="about">
+      <p class="eyebrow">About</p>
+      <h2 class="page-title">About</h2>
+      <div class="placeholder-box">
+        <p>Short biography and teaching approach placeholder.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="contact" data-section="contact">
+      <p class="eyebrow">Contact</p>
+      <h2 class="page-title">Contact</h2>
+      <div class="simple-card-grid">
+        <article class="info-card">
+          <h3>Email</h3>
+          <p class="muted-text">hello@example.com</p>
+        </article>
+        <article class="info-card">
+          <h3>Location</h3>
+          <p class="muted-text">Frankfurt / Rishikesh</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top">Pankaj Sharma</a>
+        <p>Frankfurt Rishikesh</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#contact">FAQs</a>
+        <a href="#contact">Partners</a>
+        <a href="#contact">Reviews</a>
+        <a href="#contact">Terms &amp; Conditions</a>
+        <a href="#classes">Breathing</a>
+        <a href="#library">Blog</a>
+        <a href="#contact">Newsletter</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
