@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pankaj Sharma | Reserve Confirmation</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="reserve-confirmation">
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Pankaj Sharma</a>
+      <div class="header-panel">
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="index.html#classes">Classes</a>
+          <a class="nav-link" href="index.html#prices">Prices</a>
+          <a class="nav-link" href="index.html#workshops">Workshops</a>
+          <a class="nav-link" href="index.html#retreats">Retreats</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section container">
+      <div class="reserve-confirm-card">
+        <p class="eyebrow">Reserve</p>
+        <h1 class="page-title reserve-title">Payment received <span aria-hidden="true">✅</span></h1>
+        <p class="muted-text">Please confirm on WhatsApp so the class can be reserved manually.</p>
+
+        <div class="reserve-detail-list">
+          <div class="reserve-detail-row"><span>Product</span><strong data-reserve-detail="product">-</strong></div>
+          <div class="reserve-detail-row"><span>Class</span><strong data-reserve-detail="class">-</strong></div>
+          <div class="reserve-detail-row"><span>Day</span><strong data-reserve-detail="day">-</strong></div>
+          <div class="reserve-detail-row"><span>Time</span><strong data-reserve-detail="time">-</strong></div>
+        </div>
+
+        <div class="reserve-actions">
+          <a class="btn btn-accent btn-booking" href="#" data-reserve-whatsapp>Confirm on WhatsApp</a>
+          <a class="btn" href="index.html#classes">Back to Classes</a>
+        </div>
+
+        <p class="muted-text reserve-hint">
+          WhatsApp opens automatically after 1.2 seconds. If not, use the button above.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="data/schedule.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

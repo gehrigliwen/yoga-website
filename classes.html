@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pankaj Sharma | Classes</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="classes">
+  <header class="site-header" data-header>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Pankaj Sharma</a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="header-panel" data-menu-toggle>
+        <span></span><span></span><span></span>
+        <span class="sr-only">Toggle navigation</span>
+      </button>
+
+      <div class="header-panel" id="header-panel" data-header-panel>
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="classes.html" data-nav="classes" data-i18n="nav.classes">Classes</a>
+          <a class="nav-link" href="prices.html" data-nav="prices" data-i18n="nav.prices">Prices</a>
+          <a class="nav-link" href="#" data-nav="workshops" data-i18n="nav.workshops">Workshops</a>
+          <a class="nav-link" href="#" data-nav="retreats" data-i18n="nav.retreats">Retreats</a>
+          <a class="nav-link" href="#" data-nav="about" data-i18n="nav.about">About</a>
+          <a class="nav-link" href="#" data-nav="contact" data-i18n="nav.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-toggle" role="group" aria-label="Language toggle">
+            <button type="button" class="lang-option" data-lang-option="en" aria-pressed="true">EN</button>
+            <span>/</span>
+            <button type="button" class="lang-option" data-lang-option="de" aria-pressed="false">DE</button>
+          </div>
+          <a class="login-btn" href="https://www.momoyoga.com/login" target="_blank" rel="noopener noreferrer" data-i18n="nav.login">Login</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="page-main">
+    <section class="section container">
+      <p class="eyebrow" data-i18n="classes.eyebrow">Booking</p>
+      <h1 class="page-title" data-i18n="classes.title">Classes</h1>
+
+      <div class="policy-block">
+        <p class="muted-text" data-i18n="classes.policy1">Limited spots (max 20). Please book in advance.</p>
+        <p class="muted-text" data-i18n="classes.policy2">Free cancellation up to 12 hours before class.</p>
+      </div>
+
+      <div class="action-row">
+        <a class="btn btn-accent" href="BOOKING_CALENDAR_URL_PLACEHOLDER" target="_blank" rel="noopener noreferrer" data-i18n="classes.ctaBook">Book classes</a>
+        <a class="btn" href="https://www.momoyoga.com/login" target="_blank" rel="noopener noreferrer" data-i18n="classes.ctaLogin">Login</a>
+        <a class="btn" href="PRICING_URL_PLACEHOLDER" target="_blank" rel="noopener noreferrer" data-i18n="classes.ctaPass">Buy a pass</a>
+      </div>
+
+      <div class="schedule-embed-shell">
+        <div id="momoyoga-schedule"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html">Pankaj Sharma</a>
+        <p>Frankfurt</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="classes.html" data-i18n="nav.classes">Classes</a>
+        <a href="prices.html" data-i18n="nav.prices">Prices</a>
+        <a href="#" data-i18n="nav.about">About</a>
+        <a href="#" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

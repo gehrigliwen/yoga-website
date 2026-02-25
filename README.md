@@ -1,33 +1,71 @@
-# Pankaj Sharma Static Website (Mockup-based)
+# Pankaj Sharma Yoga Studio Website (Static)
 
-Responsive single-page static website (HTML/CSS/JS) with:
+Static HTML/CSS/JS website with:
 
-- One-page landing + sections (anchor/bookmark navigation)
-- Classes / Workshops placeholders
-- Retreat overview + retreat detail section on same page
-- Mobile menu, active nav highlight on scroll, accordion, EN/DE label toggle
+- `index.html` (landing)
+- `classes.html` (Momoyoga schedule integration via JavaScript, no iframe)
+- `prices.html` (price overview + Momoyoga pricing CTA)
 
-## Dateien
+## Files
 
 - `index.html`
-- `css/styles.css`
-- `js/main.js`
-- `assets/img/*`
+- `classes.html`
+- `prices.html`
+- `assets/css/styles.css`
+- `assets/js/main.js`
+- `README.md`
 
-## Lokal starten
+## Run locally
 
-Option 1:
+Open any page directly in the browser, for example:
 
-- `index.html` direkt im Browser öffnen
+- `index.html`
 
-Option 2 (empfohlen):
+Or use a local server (recommended), e.g. VS Code Live Server.
 
-- Mit VS Code + Live Server öffnen
-- Projektordner starten und `index.html` laden
+## Connect Momoyoga (important)
 
-## Hinweise
+Momoyoga does **not** support iframe embeds for the schedule on websites.
+Use the **JavaScript integration** provided by Momoyoga.
 
-- Keine Build-Tools erforderlich
-- Sprache ist standardmäßig `EN` (persistiert via `localStorage`)
-- Kalender/Booking-Bereiche sind Platzhalter
-- Header-Navigation verwendet Bookmarks (`#classes`, `#retreats`, ...)
+### 1) Get your Momoyoga links
+
+In Momoyoga, get your unique links (for example from settings/share links / schedule registration links):
+
+- your public booking calendar URL
+- your pricing / passes purchase URL
+
+### 2) Replace placeholders in `assets/js/main.js`
+
+Replace these placeholders:
+
+- `BOOKING_CALENDAR_URL_PLACEHOLDER`
+- `PRICING_URL_PLACEHOLDER`
+- `MOMOYOGA_JS_EMBED_SNIPPET_PLACEHOLDER`
+
+The config object in `assets/js/main.js` contains:
+
+- `BOOKING_CALENDAR_URL`
+- `PRICING_URL`
+- `MOMOYOGA_SCHEDULE_SCRIPT_URL`
+
+### 3) Paste the official Momoyoga JavaScript schedule integration snippet
+
+In `assets/js/main.js`, find:
+
+- `MOMOYOGA_JS_EMBED_SNIPPET_PLACEHOLDER`
+
+Paste the official Momoyoga JavaScript schedule integration snippet there (or adapt the `loadMomoyogaSchedule()` function with the exact script URL + initialization code from Momoyoga).
+
+## Fallback behavior
+
+If Momoyoga is not connected yet (placeholder values still present), the Classes page shows a fallback card:
+
+- “Booking calendar will appear here once Momoyoga is connected.”
+- button linking to `BOOKING_CALENDAR_URL_PLACEHOLDER`
+
+## Notes
+
+- Default language is EN (`EN/DE` toggle stored in `localStorage`)
+- Responsive header with mobile hamburger menu
+- Active nav item is underlined
